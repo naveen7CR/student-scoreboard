@@ -1,0 +1,40 @@
+.table-container {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    overflow-x: auto;
+    margin-bottom: 30px;
+}
+
+.student-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.student-table thead {
+    background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+}
+
+.student-table th {
+    padding: 15px;
+    color: white;
+    font-weight: bold;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.student-table td {
+    padding: 12px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.student-table tbody tr:nth-child(even) {
+    background-color: #fff9e6;
+}
+
+.student-table tbody tr:nth-child(odd) {
+    background-color: #fff;
+}

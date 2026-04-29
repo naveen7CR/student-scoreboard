@@ -1,0 +1,59 @@
+.student-row {
+    transition: all 0.3s ease;
+}
+
+.student-row:hover {
+    background-color: #fff3cd;
+    transform: scale(1.01);
+}
+
+.student-name {
+    font-weight: bold;
+    color: #ff6b6b;
+    font-size: 1.1rem;
+    padding: 12px;
+}
+
+.student-score-cell {
+    padding: 10px;
+}
+
+.score-input {
+    width: 80px;
+    padding: 8px;
+    border: 2px solid #ffd93d;
+    border-radius: 8px;
+    font-size: 1rem;
+    text-align: center;
+    background-color: #fff;
+    transition: all 0.3s ease;
+}
+
+.score-input:focus {
+    outline: none;
+    border-color: #ff6b6b;
+    box-shadow: 0 0 10px rgba(255, 107, 107, 0.3);
+}
+
+.status {
+    font-weight: bold;
+    padding: 12px;
+    font-size: 1rem;
+}
+
+.status.pass {
+    color: #2ecc71;
+    text-shadow: 0 0 5px rgba(46, 204, 113, 0.3);
+}
+
+.status.fail {
+    color: #e74c3c;
+    text-shadow: 0 0 5px rgba(231, 76, 60, 0.3);
+}
+
+.score-value {
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 12px;
+    color: #ff9a9e;
+}
